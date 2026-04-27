@@ -1,0 +1,113 @@
+.page { animation: fadeIn 0.35s ease both; }
+
+/* KPI Grid */
+.kpiGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.kpiCard { position: relative; min-height: 120px; }
+.kpiIcon {
+  width: 44px; height: 44px; border-radius: 50%;
+  background: var(--color-surface);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--color-primary); margin-bottom: 12px;
+}
+.kpiIconRed { background: var(--color-delayed-bg); color: var(--color-delayed); }
+.kpiBadge {
+  position: absolute; top: 20px; right: 20px;
+  font-size: 11px; font-weight: 600;
+  padding: 3px 8px; border-radius: var(--radius-full);
+}
+.kpiBadgeGreen { background: var(--color-delivered-bg); color: var(--color-delivered); }
+.kpiBadgeBlue  { background: var(--color-transit-bg);   color: var(--color-transit); }
+.kpiBadgeRed   { background: var(--color-delayed-bg);   color: var(--color-delayed); }
+.kpiSub {
+  position: absolute; top: 20px; right: 20px;
+  font-size: 11px; color: var(--color-text-muted);
+}
+.kpiValue {
+  font-size: 32px; font-weight: 800;
+  color: var(--color-text-primary); line-height: 1;
+  margin-bottom: 4px;
+}
+.kpiValueRed { color: var(--color-delayed); }
+.kpiLabel { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-text-muted); }
+
+/* Charts row */
+.chartsRow { display: flex; gap: 16px; align-items: stretch; }
+.chartHeader {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  margin-bottom: 20px;
+}
+.chartTitle { font-size: 16px; font-weight: 700; margin-bottom: 2px; }
+.chartLegend { display: flex; align-items: center; gap: 8px; }
+.legendDot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+
+/* Network Reach */
+.networkCard {
+  width: 300px; flex-shrink: 0;
+  background: var(--color-primary) !important;
+  color: #fff;
+}
+.networkTitle { font-size: 18px; font-weight: 700; margin-bottom: 4px; }
+.networkRoute { margin-bottom: 16px; }
+.networkRouteTop {
+  display: flex; justify-content: space-between;
+  font-size: 13px; margin-bottom: 6px;
+}
+.networkRouteLabel { color: rgba(255,255,255,0.8); }
+.networkRoutePct { font-weight: 700; color: var(--color-accent); }
+.networkBar {
+  height: 6px; background: rgba(255,255,255,0.15);
+  border-radius: var(--radius-full); overflow: hidden;
+}
+.networkBarFill {
+  height: 100%; background: var(--color-accent);
+  border-radius: var(--radius-full);
+  transition: width 0.6s ease;
+}
+.networkPartners {
+  margin-top: 20px; padding-top: 16px;
+  border-top: 1px solid rgba(255,255,255,0.15);
+  display: flex; align-items: center; gap: 10px;
+}
+.networkPartnersNum { font-size: 28px; font-weight: 800; color: var(--color-accent); }
+.networkPartnersLabel { font-size: 13px; color: rgba(255,255,255,0.65); line-height: 1.4; }
+
+/* Table */
+.tableHeader {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 20px 20px 16px; border-bottom: 1px solid var(--color-border);
+}
+.tableTitle { font-size: 18px; font-weight: 700; }
+.tableActions { display: flex; align-items: center; gap: 10px; }
+.filterSelect {
+  padding: 6px 12px;
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: 13px; color: var(--color-text-primary);
+  background: var(--color-card); cursor: pointer; outline: none;
+  font-family: inherit;
+}
+.filterSelect:focus { border-color: var(--color-primary); }
+
+.clientCell { display: flex; align-items: center; gap: 10px; font-size: 14px; }
+.tableFoot {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 20px; border-top: 1px solid var(--color-border);
+}
+.pagination { display: flex; gap: 4px; }
+
+/* FAB */
+.fab {
+  position: fixed; bottom: 32px; right: 32px;
+  width: 52px; height: 52px;
+  background: var(--color-primary);
+  color: #fff; border: none; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; box-shadow: var(--shadow-lg);
+  transition: all var(--transition-fast);
+}
+.fab:hover { background: var(--color-accent); color: var(--color-primary); transform: scale(1.08); }

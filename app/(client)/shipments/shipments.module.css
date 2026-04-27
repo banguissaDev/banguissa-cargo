@@ -1,0 +1,106 @@
+.page { animation: fadeIn 0.35s ease both; }
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 20px;
+  align-items: start;
+}
+
+.leftCol { display: flex; flex-direction: column; gap: 0; }
+.rightCol { display: flex; flex-direction: column; gap: 0; position: sticky; top: 80px; }
+
+/* Featured card */
+.featuredCard { cursor: pointer; transition: box-shadow 0.2s ease, transform 0.2s ease; }
+.featuredCard:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+
+.featuredTop {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 6px;
+}
+.trackingId {
+  font-size: 11px; font-weight: 600; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--color-text-muted);
+}
+.featuredRoute {
+  font-size: 28px; font-weight: 700;
+  color: var(--color-text-primary); margin-bottom: 24px;
+  display: flex; align-items: center; gap: 12px;
+}
+.routeArrow { color: var(--color-text-muted); font-weight: 300; }
+
+/* Progress track */
+.progressTrack {
+  display: flex; align-items: center; gap: 16px; margin-bottom: 24px;
+}
+.progressOrigin, .progressDest {
+  display: flex; flex-direction: column; align-items: center; gap: 4px;
+  font-size: 12px; color: var(--color-text-muted); white-space: nowrap;
+}
+.progressDate { font-size: 10px; }
+.progressBarWrap {
+  flex: 1; position: relative; display: flex; align-items: center;
+}
+.progressShip {
+  position: absolute;
+  transform: translateX(-50%);
+  background: var(--color-accent);
+  color: var(--color-primary);
+  border-radius: 50%;
+  width: 28px; height: 28px;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  top: 50%; margin-top: -14px;
+}
+
+.featuredFooter {
+  display: flex; align-items: center; justify-content: space-between;
+  padding-top: 16px; border-top: 1px solid var(--color-border);
+}
+.etaLabel { font-size: 11px; color: var(--color-text-muted); display: block; }
+.etaValue { font-size: 14px; font-weight: 600; color: var(--color-text-primary); }
+.etaDelayed { color: var(--color-delayed) !important; }
+
+/* Other shipments table */
+.tableHeader {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--color-border);
+}
+.tableTitle { font-size: 15px; font-weight: 600; }
+.modeCell {
+  display: flex; align-items: center; gap: 6px;
+  font-size: 13px; color: var(--color-text-secondary);
+}
+
+/* Right col cards */
+.miniCardTop {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+.mapPlaceholder {
+  height: 150px;
+  background: linear-gradient(135deg, #e8f4f8 0%, #c8e8f0 100%);
+  display: flex; align-items: center; justify-content: center;
+}
+
+.summaryCard {
+  background: var(--color-primary) !important;
+  color: #fff;
+  margin-top: 16px;
+}
+.summaryValue {
+  font-size: 32px; font-weight: 800; color: var(--color-accent); line-height: 1;
+}
+.summaryMeta {
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 12px; color: rgba(255,255,255,0.6); margin: 6px 0 12px;
+}
+.summaryUp { color: #4ade80; font-weight: 600; }
+.summaryDivider { border-top: 1px solid rgba(255,255,255,0.15); margin: 12px 0; }
+.summaryPerf { font-size: 28px; font-weight: 800; color: var(--color-accent); }
+
+/* Skeleton */
+.skeletonGrid { display: grid; grid-template-columns: 1fr 280px; gap: 20px; }
+.skeletonCard { padding: 24px; }

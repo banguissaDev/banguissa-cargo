@@ -1,0 +1,124 @@
+.page { animation: fadeIn 0.35s ease both; }
+.loadingWrap { padding: 24px; }
+
+.pageHeader {
+  display: flex; align-items: flex-end; justify-content: space-between;
+  margin-bottom: 24px;
+}
+.shipmentIdLabel {
+  font-size: 12px; font-weight: 700;
+  letter-spacing: 0.1em; color: var(--color-accent-dark);
+  text-transform: uppercase; margin-bottom: 4px;
+}
+.headerActions { display: flex; gap: 10px; }
+
+.mainGrid {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 20px; align-items: start;
+}
+.leftCol { display: flex; flex-direction: column; }
+.rightCol { position: sticky; top: 80px; display: flex; flex-direction: column; }
+
+.sectionTitle { font-size: 16px; font-weight: 600; margin-bottom: 20px; }
+.cardHeader {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 20px; border-bottom: 1px solid var(--color-border);
+}
+.cardHeader .sectionTitle { margin-bottom: 0; }
+
+/* Timeline */
+.timeline {
+  display: flex; justify-content: space-between;
+  align-items: flex-start; position: relative;
+  margin-bottom: 24px;
+}
+.timelineStep {
+  display: flex; flex-direction: column; align-items: center;
+  gap: 8px; position: relative; flex: 1;
+}
+.timelineIcon {
+  width: 40px; height: 40px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--color-surface); color: var(--color-text-muted);
+  border: 2px solid var(--color-border);
+  transition: all 0.2s;
+  z-index: 1;
+}
+.timelineIcon.done {
+  background: var(--color-primary); color: #fff; border-color: var(--color-primary);
+}
+.timelineIcon.current {
+  background: var(--color-accent); color: var(--color-primary);
+  border-color: var(--color-accent); box-shadow: 0 0 0 4px rgba(245,197,24,0.2);
+}
+.timelineLabel { font-size: 12px; font-weight: 500; color: var(--color-text-muted); text-align: center; }
+.currentLabel { color: var(--color-primary); font-weight: 700; }
+.activeNow { font-size: 10px; color: var(--color-accent-dark); font-weight: 600; }
+.pendingLabel { font-size: 10px; color: var(--color-text-muted); }
+.timelineConnector {
+  position: absolute;
+  top: 20px; left: 60%; width: 80%; height: 2px;
+  background: var(--color-border); z-index: 0;
+}
+.timelineConnector.connectorDone { background: var(--color-primary); }
+
+/* Info row */
+.infoRow { display: flex; gap: 0; }
+.infoCell {
+  flex: 1; display: flex; align-items: flex-start; gap: 12px;
+  padding: 16px;
+  border-right: 1px solid var(--color-border);
+}
+.infoCell:last-child { border-right: none; }
+.infoCellLabel { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--color-text-muted); margin-bottom: 4px; }
+.infoCellValue { font-size: 14px; font-weight: 600; color: var(--color-text-primary); }
+
+/* Activity log */
+.activityList { padding: 16px 20px; display: flex; flex-direction: column; gap: 16px; }
+.activityItem { display: flex; gap: 12px; align-items: flex-start; }
+.activityDot {
+  width: 10px; height: 10px; border-radius: 50%;
+  background: var(--color-border); flex-shrink: 0; margin-top: 4px;
+}
+.activityDotActive { background: var(--color-primary); }
+.activityContent { flex: 1; }
+.activityTitle { font-size: 14px; font-weight: 600; margin-bottom: 2px; }
+.activityDesc { font-size: 13px; color: var(--color-text-secondary); margin-bottom: 4px; }
+.activityTime { font-size: 11px; color: var(--color-text-muted); }
+
+/* Map */
+.mapHeader {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 16px; border-bottom: 1px solid var(--color-border);
+}
+.liveIndicator { display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; }
+.liveDot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--color-delayed);
+  animation: pulse 2s ease infinite;
+}
+.mapLoading {
+  height: 260px; display: flex; align-items: center; justify-content: center;
+  background: var(--color-surface); color: var(--color-text-muted); font-size: 13px;
+}
+.mapFooter {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 16px;
+}
+.mapFooterLabel { display: block; font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--color-text-muted); }
+.mapFooterValue { font-size: 14px; font-weight: 700; color: var(--color-text-primary); }
+
+/* Help card */
+.helpCard { background: var(--color-primary) !important; color: #fff; text-align: center; }
+.helpIcon {
+  width: 48px; height: 48px; border-radius: 50%;
+  background: rgba(255,255,255,0.12);
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 12px; color: var(--color-accent);
+}
+.helpTitle { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+.helpDesc { font-size: 13px; color: rgba(255,255,255,0.7); margin-bottom: 16px; line-height: 1.6; }
+.helpBtn { margin-bottom: 10px; }
+.helpBtnSecondary { border-color: rgba(255,255,255,0.3) !important; color: #fff !important; }
+.helpBtnSecondary:hover { background: rgba(255,255,255,0.08) !important; }
